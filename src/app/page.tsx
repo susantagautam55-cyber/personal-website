@@ -58,7 +58,7 @@ export default function Home() {
         </div>
         <div className="portrait" aria-label="Portfolio profile placeholder">
           <div className="portrait-ring">
-            <img src="/profile.png" alt="Susanta Gautam" />
+            <img src="/personal-website/profile.png" alt="Susanta Gautam" />
           </div>
         </div>
       </section>

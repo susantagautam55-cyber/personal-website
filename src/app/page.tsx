@@ -112,9 +112,14 @@ export default function Home() {
         <p className="section-label">03 / Contact</p>
         <h2>Have a project or idea?</h2>
         <p>Let&apos;s build something useful and memorable together.</p>
-        <a className="button primary" href="https://github.com/susantagautam55-cyber">
-          Visit GitHub
-        </a>
+        <div className="hero-actions" style={{ justifyContent: "center" }}>
+          <a className="button primary" href="mailto:susantagautam55@gmail.com">
+            Email me
+          </a>
+          <a className="button secondary" href="https://www.linkedin.com/in/susanta-gautam-433190387" target="_blank" rel="noopener noreferrer">
+            LinkedIn
+          </a>
+        </div>
       </section>
 
       <footer>

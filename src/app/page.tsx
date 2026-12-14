@@ -1,9 +1,10 @@
 export default function Home() {
   const projects = [
     {
-      title: "Project One",
-      description: "A featured portfolio project. Add your best work, its impact, and the technologies used.",
-      tags: ["Next.js", "TypeScript"],
+      title: "Rakshak",
+      description: "One place to reach a doctor, find medicine, and get help when every minute matters. The technical experiment explores simulated accident detection as part of a connected-care vision.",
+      tags: ["Node.js", "Express.js", "Gemini API", "Twilio"],
+      url: "https://susantagautam55-cyber.github.io/Rakshak.AI/",
     },
     {
       title: "Project Two",
@@ -91,7 +92,13 @@ export default function Home() {
               <div className={`project-art art-${index + 1}`}>
                 <span>0{index + 1}</span>
               </div>
-              <h3>{project.title}</h3>
+              <h3>
+                {"url" in project ? (
+                  <a href={project.url} target="_blank" rel="noopener noreferrer">
+                    {project.title} ↗
+                  </a>
+                ) : project.title}
+              </h3>
               <p>{project.description}</p>
               <div className="tags">
                 {project.tags.map((tag) => <span key={tag}>{tag}</span>)}

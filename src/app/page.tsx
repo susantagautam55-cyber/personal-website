@@ -1,23 +1,4 @@
 export default function Home() {
-  const projects = [
-    {
-      title: "Rakshak",
-      description: "One place to reach a doctor, find medicine, and get help when every minute matters. The technical experiment explores simulated accident detection as part of a connected-care vision.",
-      tags: ["Node.js", "Express.js", "Gemini API", "Twilio"],
-      url: "https://susantagautam55-cyber.github.io/Rakshak.AI/",
-    },
-    {
-      title: "Project Two",
-      description: "A second project that demonstrates your problem-solving and development skills.",
-      tags: ["React", "Node.js"],
-    },
-    {
-      title: "Cybersecurity Lab",
-      description: "Document your OSCP preparation, security research, and practical lab work.",
-      tags: ["Linux", "Security"],
-    },
-  ];
-
   const skills = [
     "JavaScript",
     "TypeScript",
@@ -56,7 +37,7 @@ export default function Home() {
             <a className="button secondary" href="#contact">Get in touch</a>
           </div>
         </div>
-        <div className="portrait" aria-label="Portfolio profile placeholder">
+        <div className="portrait">
           <div className="portrait-ring">
             <img src="/personal-website/profile.png" alt="Susanta Gautam" />
           </div>
@@ -83,29 +64,58 @@ export default function Home() {
       <section className="section" id="projects">
         <p className="section-label">02 / Projects</p>
         <div className="section-heading">
-          <h2>Selected work</h2>
-          <span>Featured projects</span>
+          <h2>Featured case study</h2>
+          <span>One project, two technical threads</span>
         </div>
-        <div className="project-grid">
-          {projects.map((project, index) => (
-            <article className="project-card" key={project.title}>
-              <div className={`project-art art-${index + 1}`}>
-                <span>0{index + 1}</span>
-              </div>
-              <h3>
-                {"url" in project ? (
-                  <a href={project.url} target="_blank" rel="noopener noreferrer">
-                    {project.title} ↗
-                  </a>
-                ) : project.title}
-              </h3>
-              <p>{project.description}</p>
-              <div className="tags">
-                {project.tags.map((tag) => <span key={tag}>{tag}</span>)}
-              </div>
-            </article>
-          ))}
-        </div>
+        <article className="flagship">
+          <div className="flagship-art">
+            <span>RAKSHAK<span className="orange">.AI</span></span>
+            <p>SIMULATED TRACE RESEARCH / 2026</p>
+          </div>
+          <div className="flagship-content">
+            <p className="project-kicker">Educational research prototype · Simulated data only</p>
+            <h3>Rakshak.AI</h3>
+            <p className="flagship-intro">
+              Exploring how synthetic vehicle-impact traces can be reviewed
+              with transparent engineering and explicit safety boundaries.
+              This is not a crash detector, medical tool, or emergency service.
+            </p>
+            <div className="case-study-grid">
+              <section>
+                <p className="section-label">01 / Engine</p>
+                <h4>Sensor Sequence Engine &amp; Safety Contract</h4>
+                <p>
+                  A Node.js and Express sequence-analysis experiment with
+                  world-frame IMU features, deterministic synthetic scenarios,
+                  input validation, and explicit manual-review-only outcomes.
+                </p>
+                <div className="tags">
+                  <span>Node.js</span><span>Express</span><span>World-frame IMU</span><span>90 tests passing</span>
+                </div>
+              </section>
+              <section>
+                <p className="section-label">02 / Workbench</p>
+                <h4>Interactive Trace-Replay Workbench</h4>
+                <p>
+                  Replays synthetic traces with SVG waveform plots and an
+                  in-memory offline retry queue. The workbench currently runs
+                  locally with the project backend; the public Pages site is
+                  the project overview, not the interactive workbench.
+                </p>
+                <div className="tags">
+                  <span>SVG plots</span><span>Offline retry queue</span><span>GitHub Pages overview</span>
+                </div>
+              </section>
+            </div>
+            <div className="project-links">
+              <a href="https://susantagautam55-cyber.github.io/Rakshak.AI/" target="_blank" rel="noopener noreferrer">Project site ↗</a>
+              <a href="https://github.com/susantagautam55-cyber/Rakshak.AI" target="_blank" rel="noopener noreferrer">GitHub repository ↗</a>
+              <a href="https://github.com/susantagautam55-cyber/Rakshak.AI/blob/main/A_STATE_TECHNICAL_REPORT.md" target="_blank" rel="noopener noreferrer">Technical report ↗</a>
+              <a href="https://github.com/susantagautam55-cyber/Rakshak.AI/blob/main/SAFETY_CONTRACT.md" target="_blank" rel="noopener noreferrer">Safety contract ↗</a>
+              <a href="https://github.com/susantagautam55-cyber/Rakshak.AI/blob/main/experiments/accident-detection/frontend/trace-replay.html" target="_blank" rel="noopener noreferrer">Trace-replay source ↗</a>
+            </div>
+          </div>
+        </article>
       </section>
 
       <section className="contact" id="contact">
